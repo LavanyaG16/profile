@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lavanya G - QA Engineer</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background-color: #4CAF50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    main {
+      padding: 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+    section {
+      margin-bottom: 30px;
+    }
+    h2 {
+      color: #4CAF50;
+    }
+    a {
+      color: #4CAF50;
+      text-decoration: none;
+    }
+    footer {
+      text-align: center;
+      padding: 10px;
+      font-size: 0.9em;
+      background-color: #eee;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Lavanya G</h1>
+    <p>QA Engineer | Mobile App Tester | API Testing</p>
+    <p>
+      📞 +91-9448481661 |
+      ✉️ <a href="mailto:joinlavanya2001@gmail.com">joinlavanya2001@gmail.com</a> |
+    </p>
+  </header>
+
+  <main>
+    <section>
+      <h2>About Me</h2>
+      <p>
+        I am a passionate and detail-oriented QA Engineer with hands-on experience in manual testing for mobile apps (Android & iOS), API testing using Postman, and basic mobile automation using Appium. I enjoy working in Agile teams and take pride in ensuring the quality and usability of products.
+      </p>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <ul>
+        <li>Manual Testing – Functional, UI/UX, Regression</li>
+        <li>Mobile App Testing – Android & iOS</li>
+        <li>API Testing – Postman, JSON</li>
+        <li>SQL – DDL, DML, Joins</li>
+        <li>Automation (Basics) – Appium, Selenium</li>
+        <li>Tools – Slack, Google Sheets</li>
+        <li>Languages – Java (Basic), Python (Basic)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <p><strong>QA Engineer</strong> – Openturf Technologies, Bangalore (May 2025 – Present)</p>
+      <ul>
+        <li>Executed manual testing on Android/iOS apps</li>
+        <li>Reported bugs, collaborated with devs, and ensured timely delivery</li>
+        <li>Participated in Agile meetings and regression testing</li>
+      </ul>
+      <p><strong>QA Intern</strong> – Openturf Technologies (Nov 2024 – Apr 2025)</p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <p>B.Tech in Information Science, MITM Mysore, 2023 – CGPA: 8.15</p>
+    </section>
+
+    <section>
+      <h2>Certifications</h2>
+      <ul>
+        <li>Manual Testing – QSpiders</li>
+        <li>API Testing with Postman – Udemy</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Lavanya G. All rights reserved.
+  </footer>
+
+</body>
+</html>
